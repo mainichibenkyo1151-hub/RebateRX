@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-08T01:21:42.456381Z",
+  "generatedAt": "2026-12-08T17:44:18.937775Z",
   "count": 25,
   "articles": [
+    {
+      "id": "https://feeds.feedblitz.com/~/976188377/0/drugchannels~The-Private-Label-Biosimilar-Paradox-in-Medicare-Part-D-rerun.html",
+      "headline": {
+        "en": "The Private Label Biosimilar Paradox in Medicare Part D (rerun)",
+        "es": "The Private Label Biosimilar Paradox in Medicare Part D (rerun)",
+        "zh": "The Private Label Biosimilar Paradox in Medicare Part D (rerun)",
+        "vi": "The Private Label Biosimilar Paradox in Medicare Part D (rerun)",
+        "ja": "The Private Label Biosimilar Paradox in Medicare Part D (rerun)"
+      },
+      "summary": {
+        "en": "This week, we're rerunning some popular posts while we prepare for Friday’s live video webinar: Drug Channels Outlook 2027 . We'll be discussing biosimilars as well as the Part D market. Click here to see the original post from September 2026. By Tyler Novotny and Bryce Platt PBM-affiliated private ",
+        "es": "This week, we're rerunning some popular posts while we prepare for Friday’s live video webinar: Drug Channels Outlook 2027 . We'll be discussing biosimilars as well as the Part D market. Click here to see the original post from September 2026. By Tyler Novotny and Bryce Platt PBM-affiliated private ",
+        "zh": "This week, we're rerunning some popular posts while we prepare for Friday’s live video webinar: Drug Channels Outlook 2027 . We'll be discussing biosimilars as well as the Part D market. Click here to see the original post from September 2026. By Tyler Novotny and Bryce Platt PBM-affiliated private ",
+        "vi": "This week, we're rerunning some popular posts while we prepare for Friday’s live video webinar: Drug Channels Outlook 2027 . We'll be discussing biosimilars as well as the Part D market. Click here to see the original post from September 2026. By Tyler Novotny and Bryce Platt PBM-affiliated private ",
+        "ja": "This week, we're rerunning some popular posts while we prepare for Friday’s live video webinar: Drug Channels Outlook 2027 . We'll be discussing biosimilars as well as the Part D market. Click here to see the original post from September 2026. By Tyler Novotny and Bryce Platt PBM-affiliated private "
+      },
+      "category": "PBM",
+      "score": 100,
+      "patientImpact": {
+        "en": "May affect drug access, coverage, or cost.",
+        "es": "May affect drug access, coverage, or cost.",
+        "zh": "May affect drug access, coverage, or cost.",
+        "vi": "May affect drug access, coverage, or cost.",
+        "ja": "May affect drug access, coverage, or cost."
+      },
+      "link": "https://feeds.feedblitz.com/~/976188377/0/drugchannels~The-Private-Label-Biosimilar-Paradox-in-Medicare-Part-D-rerun.html",
+      "published": "Tue, 08 Dec 2026 11:00:00 +0000"
+    },
     {
       "id": "https://feeds.feedblitz.com/~/972270677/0/drugchannels~Drug-Channels-Outlook-Adam%e2%80%99s-Final-Webinar.html",
       "headline": {
@@ -617,34 +645,6 @@
       },
       "link": "https://feeds.feedblitz.com/~/971042027/0/drugchannels~Pharmacist-Salaries-and-Employment-in-Retail-Declines-Hospital-Gains-rerun.html",
       "published": "Tue, 06 Oct 2026 09:30:00 +0000"
-    },
-    {
-      "id": "https://feeds.feedblitz.com/~/970892330/0/drugchannels~Patient-Support-Strategy-by-Lifecycle-Stage-Launch-Growth-Maturity-and-Loss-of-Exclusivity.html",
-      "headline": {
-        "en": "Patient Support Strategy by Lifecycle Stage: Launch, Growth, Maturity, and Loss of Exclusivity",
-        "es": "Patient Support Strategy by Lifecycle Stage: Launch, Growth, Maturity, and Loss of Exclusivity",
-        "zh": "Patient Support Strategy by Lifecycle Stage: Launch, Growth, Maturity, and Loss of Exclusivity",
-        "vi": "Patient Support Strategy by Lifecycle Stage: Launch, Growth, Maturity, and Loss of Exclusivity",
-        "ja": "Patient Support Strategy by Lifecycle Stage: Launch, Growth, Maturity, and Loss of Exclusivity"
-      },
-      "summary": {
-        "en": "Today's guest post comes from Kristen Magee, Vice President of Methodology &amp; Enablement at AssistRx. Kristen explains why patient support programs (PSPs) need to evolve as products move from launch through growth, maturity, and loss of exclusivity. She outlines how manufacturers can recalibrate ",
-        "es": "Today's guest post comes from Kristen Magee, Vice President of Methodology &amp; Enablement at AssistRx. Kristen explains why patient support programs (PSPs) need to evolve as products move from launch through growth, maturity, and loss of exclusivity. She outlines how manufacturers can recalibrate ",
-        "zh": "Today's guest post comes from Kristen Magee, Vice President of Methodology &amp; Enablement at AssistRx. Kristen explains why patient support programs (PSPs) need to evolve as products move from launch through growth, maturity, and loss of exclusivity. She outlines how manufacturers can recalibrate ",
-        "vi": "Today's guest post comes from Kristen Magee, Vice President of Methodology &amp; Enablement at AssistRx. Kristen explains why patient support programs (PSPs) need to evolve as products move from launch through growth, maturity, and loss of exclusivity. She outlines how manufacturers can recalibrate ",
-        "ja": "Today's guest post comes from Kristen Magee, Vice President of Methodology &amp; Enablement at AssistRx. Kristen explains why patient support programs (PSPs) need to evolve as products move from launch through growth, maturity, and loss of exclusivity. She outlines how manufacturers can recalibrate "
-      },
-      "category": "Pharma",
-      "score": 0,
-      "patientImpact": {
-        "en": "May affect drug access, coverage, or cost.",
-        "es": "May affect drug access, coverage, or cost.",
-        "zh": "May affect drug access, coverage, or cost.",
-        "vi": "May affect drug access, coverage, or cost.",
-        "ja": "May affect drug access, coverage, or cost."
-      },
-      "link": "https://feeds.feedblitz.com/~/970892330/0/drugchannels~Patient-Support-Strategy-by-Lifecycle-Stage-Launch-Growth-Maturity-and-Loss-of-Exclusivity.html",
-      "published": "Fri, 02 Oct 2026 10:30:00 +0000"
     },
     {
       "id": "https://www.fiercepharma.com/resource/glp-1-paradox-strong-clinical-evidence-weak-persistence-rates",
