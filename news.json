@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T20:02:00.691315Z",
+  "generatedAt": "2026-12-10T13:12:23.822296Z",
   "count": 25,
   "articles": [
     {
@@ -395,6 +395,34 @@
       "published": "Fri, 23 Oct 2026 10:00:00 +0000"
     },
     {
+      "id": "https://feeds.feedblitz.com/~/976485824/0/drugchannels~The-KShaped-Pharmacy-Shakeout-Consolidation-in-Cities-Lost-Access-in-Rural-America-rerun.html",
+      "headline": {
+        "en": "The K-Shaped Pharmacy Shakeout: Consolidation in Cities, Lost Access in Rural America (rerun)",
+        "es": "The K-Shaped Pharmacy Shakeout: Consolidation in Cities, Lost Access in Rural America (rerun)",
+        "zh": "The K-Shaped Pharmacy Shakeout: Consolidation in Cities, Lost Access in Rural America (rerun)",
+        "vi": "The K-Shaped Pharmacy Shakeout: Consolidation in Cities, Lost Access in Rural America (rerun)",
+        "ja": "The K-Shaped Pharmacy Shakeout: Consolidation in Cities, Lost Access in Rural America (rerun)"
+      },
+      "summary": {
+        "en": "This week, we're rerunning some popular posts while we prepare for tomorrow’s live video webinar: Drug Channels Outlook 2027 . We'll be discussing pharmacy reimbursement. Click here to see the original post from August 2026. By Bryce Platt, PharmD The United States has almost 8,000 fewer retail phar",
+        "es": "This week, we're rerunning some popular posts while we prepare for tomorrow’s live video webinar: Drug Channels Outlook 2027 . We'll be discussing pharmacy reimbursement. Click here to see the original post from August 2026. By Bryce Platt, PharmD The United States has almost 8,000 fewer retail phar",
+        "zh": "This week, we're rerunning some popular posts while we prepare for tomorrow’s live video webinar: Drug Channels Outlook 2027 . We'll be discussing pharmacy reimbursement. Click here to see the original post from August 2026. By Bryce Platt, PharmD The United States has almost 8,000 fewer retail phar",
+        "vi": "This week, we're rerunning some popular posts while we prepare for tomorrow’s live video webinar: Drug Channels Outlook 2027 . We'll be discussing pharmacy reimbursement. Click here to see the original post from August 2026. By Bryce Platt, PharmD The United States has almost 8,000 fewer retail phar",
+        "ja": "This week, we're rerunning some popular posts while we prepare for tomorrow’s live video webinar: Drug Channels Outlook 2027 . We'll be discussing pharmacy reimbursement. Click here to see the original post from August 2026. By Bryce Platt, PharmD The United States has almost 8,000 fewer retail phar"
+      },
+      "category": "Pharma",
+      "score": 10,
+      "patientImpact": {
+        "en": "May affect drug access, coverage, or cost.",
+        "es": "May affect drug access, coverage, or cost.",
+        "zh": "May affect drug access, coverage, or cost.",
+        "vi": "May affect drug access, coverage, or cost.",
+        "ja": "May affect drug access, coverage, or cost."
+      },
+      "link": "https://feeds.feedblitz.com/~/976485824/0/drugchannels~The-KShaped-Pharmacy-Shakeout-Consolidation-in-Cities-Lost-Access-in-Rural-America-rerun.html",
+      "published": "Thu, 10 Dec 2026 11:00:00 +0000"
+    },
+    {
       "id": "https://www.fiercepharma.com/premium/webinar/1385880",
       "headline": {
         "en": "Beyond Batch: Continuous Biomanufacturing at Commercial Scale",
@@ -645,34 +673,6 @@
       },
       "link": "https://feeds.feedblitz.com/~/971175902/0/drugchannels~Transparency-is-No-Longer-a-Compliance-Issue.html",
       "published": "Fri, 09 Oct 2026 10:30:00 +0000"
-    },
-    {
-      "id": "https://feeds.feedblitz.com/~/971042027/0/drugchannels~Pharmacist-Salaries-and-Employment-in-Retail-Declines-Hospital-Gains-rerun.html",
-      "headline": {
-        "en": "Pharmacist Salaries and Employment in 2025: Retail Declines, Hospital Gains (rerun)",
-        "es": "Pharmacist Salaries and Employment in 2025: Retail Declines, Hospital Gains (rerun)",
-        "zh": "Pharmacist Salaries and Employment in 2025: Retail Declines, Hospital Gains (rerun)",
-        "vi": "Pharmacist Salaries and Employment in 2025: Retail Declines, Hospital Gains (rerun)",
-        "ja": "Pharmacist Salaries and Employment in 2025: Retail Declines, Hospital Gains (rerun)"
-      },
-      "summary": {
-        "en": "This week, we're rerunning some popular posts while we put the finishing touches on DCI’s 2026-27 Economic Report on Pharmaceutical Wholesalers and Specialty Distributors . Click here to see the original post from June 2026. By Adam J. Fein, Ph.D. and Greis Kapexhiu It’s time for Drug Channels ’ ann",
-        "es": "This week, we're rerunning some popular posts while we put the finishing touches on DCI’s 2026-27 Economic Report on Pharmaceutical Wholesalers and Specialty Distributors . Click here to see the original post from June 2026. By Adam J. Fein, Ph.D. and Greis Kapexhiu It’s time for Drug Channels ’ ann",
-        "zh": "This week, we're rerunning some popular posts while we put the finishing touches on DCI’s 2026-27 Economic Report on Pharmaceutical Wholesalers and Specialty Distributors . Click here to see the original post from June 2026. By Adam J. Fein, Ph.D. and Greis Kapexhiu It’s time for Drug Channels ’ ann",
-        "vi": "This week, we're rerunning some popular posts while we put the finishing touches on DCI’s 2026-27 Economic Report on Pharmaceutical Wholesalers and Specialty Distributors . Click here to see the original post from June 2026. By Adam J. Fein, Ph.D. and Greis Kapexhiu It’s time for Drug Channels ’ ann",
-        "ja": "This week, we're rerunning some popular posts while we put the finishing touches on DCI’s 2026-27 Economic Report on Pharmaceutical Wholesalers and Specialty Distributors . Click here to see the original post from June 2026. By Adam J. Fein, Ph.D. and Greis Kapexhiu It’s time for Drug Channels ’ ann"
-      },
-      "category": "Pharma",
-      "score": 0,
-      "patientImpact": {
-        "en": "May affect drug access, coverage, or cost.",
-        "es": "May affect drug access, coverage, or cost.",
-        "zh": "May affect drug access, coverage, or cost.",
-        "vi": "May affect drug access, coverage, or cost.",
-        "ja": "May affect drug access, coverage, or cost."
-      },
-      "link": "https://feeds.feedblitz.com/~/971042027/0/drugchannels~Pharmacist-Salaries-and-Employment-in-Retail-Declines-Hospital-Gains-rerun.html",
-      "published": "Tue, 06 Oct 2026 09:30:00 +0000"
     },
     {
       "id": "https://feeds.feedblitz.com/~/972752654/0/drugchannels~The-State-of-Employer-Pharmacy-Benefits-in-When-Plan-Savings-Come-From-Higher-Patient-Costs.html",
