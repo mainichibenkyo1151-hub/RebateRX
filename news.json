@@ -1,5 +1,146 @@
 {
-  "generatedAt": "2026-12-11T09:11:12.865044Z",
-  "count": 0,
-  "articles": []
+  "generatedAt": "2026-12-12T05:28:10.062840Z",
+  "count": 5,
+  "articles": [
+    {
+      "id": "https://www.fiercepharma.com/premium/webinar/1385945",
+      "headline": {
+        "en": "Modern Hematology Care: What Real-World Evidence Reveals",
+        "es": "Modern Hematology Care: What Real-World Evidence Reveals",
+        "zh": "Modern Hematology Care: What Real-World Evidence Reveals",
+        "vi": "Modern Hematology Care: What Real-World Evidence Reveals",
+        "ja": "Modern Hematology Care: What Real-World Evidence Reveals"
+      },
+      "summary": {
+        "en": "Modern Hematology Care: What Real-World Evidence Reveals dwunderlin Tue, 12/08/2026 - 12:49 Thu, 02/04/2027 - 11:00 Resource Type Webinar Amy Pierre, MSN, RN, ANP-BC Clinical advances in hematology are opening new opportunities for patients, and new questions for the researchers and clinicians who c",
+        "es": "Modern Hematology Care: What Real-World Evidence Reveals dwunderlin Tue, 12/08/2026 - 12:49 Thu, 02/04/2027 - 11:00 Resource Type Webinar Amy Pierre, MSN, RN, ANP-BC Clinical advances in hematology are opening new opportunities for patients, and new questions for the researchers and clinicians who c",
+        "zh": "Modern Hematology Care: What Real-World Evidence Reveals dwunderlin Tue, 12/08/2026 - 12:49 Thu, 02/04/2027 - 11:00 Resource Type Webinar Amy Pierre, MSN, RN, ANP-BC Clinical advances in hematology are opening new opportunities for patients, and new questions for the researchers and clinicians who c",
+        "vi": "Modern Hematology Care: What Real-World Evidence Reveals dwunderlin Tue, 12/08/2026 - 12:49 Thu, 02/04/2027 - 11:00 Resource Type Webinar Amy Pierre, MSN, RN, ANP-BC Clinical advances in hematology are opening new opportunities for patients, and new questions for the researchers and clinicians who c",
+        "ja": "Modern Hematology Care: What Real-World Evidence Reveals dwunderlin Tue, 12/08/2026 - 12:49 Thu, 02/04/2027 - 11:00 Resource Type Webinar Amy Pierre, MSN, RN, ANP-BC Clinical advances in hematology are opening new opportunities for patients, and new questions for the researchers and clinicians who c"
+      },
+      "category": "Pharma",
+      "score": 50,
+      "patientImpact": {
+        "en": "May affect drug access, coverage, or cost.",
+        "es": "May affect drug access, coverage, or cost.",
+        "zh": "May affect drug access, coverage, or cost.",
+        "vi": "May affect drug access, coverage, or cost.",
+        "ja": "May affect drug access, coverage, or cost."
+      },
+      "link": "https://www.fiercepharma.com/premium/webinar/1385945",
+      "published": "Tue, 08 Dec 2026 17:49:50 +0000"
+    },
+    {
+      "id": "https://www.fiercepharma.com/premium/webinar/1385880",
+      "headline": {
+        "en": "Beyond Batch: Continuous Biomanufacturing at Commercial Scale",
+        "es": "Beyond Batch: Continuous Biomanufacturing at Commercial Scale",
+        "zh": "Beyond Batch: Continuous Biomanufacturing at Commercial Scale",
+        "vi": "Beyond Batch: Continuous Biomanufacturing at Commercial Scale",
+        "ja": "Beyond Batch: Continuous Biomanufacturing at Commercial Scale"
+      },
+      "summary": {
+        "en": "Beyond Batch: Continuous Biomanufacturing at Commercial Scale scox Fri, 12/04/2026 - 12:49 Tue, 12/15/2026 - 11:00 Resource Type Webinar Jon Gunther Aggregation in bispecific antibodies and protein clipping in Fc-fusion proteins can complicate fed-batch manufacturing. In this presentation, we'll dra",
+        "es": "Beyond Batch: Continuous Biomanufacturing at Commercial Scale scox Fri, 12/04/2026 - 12:49 Tue, 12/15/2026 - 11:00 Resource Type Webinar Jon Gunther Aggregation in bispecific antibodies and protein clipping in Fc-fusion proteins can complicate fed-batch manufacturing. In this presentation, we'll dra",
+        "zh": "Beyond Batch: Continuous Biomanufacturing at Commercial Scale scox Fri, 12/04/2026 - 12:49 Tue, 12/15/2026 - 11:00 Resource Type Webinar Jon Gunther Aggregation in bispecific antibodies and protein clipping in Fc-fusion proteins can complicate fed-batch manufacturing. In this presentation, we'll dra",
+        "vi": "Beyond Batch: Continuous Biomanufacturing at Commercial Scale scox Fri, 12/04/2026 - 12:49 Tue, 12/15/2026 - 11:00 Resource Type Webinar Jon Gunther Aggregation in bispecific antibodies and protein clipping in Fc-fusion proteins can complicate fed-batch manufacturing. In this presentation, we'll dra",
+        "ja": "Beyond Batch: Continuous Biomanufacturing at Commercial Scale scox Fri, 12/04/2026 - 12:49 Tue, 12/15/2026 - 11:00 Resource Type Webinar Jon Gunther Aggregation in bispecific antibodies and protein clipping in Fc-fusion proteins can complicate fed-batch manufacturing. In this presentation, we'll dra"
+      },
+      "category": "Pharma",
+      "score": 0,
+      "patientImpact": {
+        "en": "May affect drug access, coverage, or cost.",
+        "es": "May affect drug access, coverage, or cost.",
+        "zh": "May affect drug access, coverage, or cost.",
+        "vi": "May affect drug access, coverage, or cost.",
+        "ja": "May affect drug access, coverage, or cost."
+      },
+      "link": "https://www.fiercepharma.com/premium/webinar/1385880",
+      "published": "Fri, 04 Dec 2026 17:49:59 +0000"
+    },
+    {
+      "id": "https://www.fiercepharma.com/resource/glp-1-paradox-strong-clinical-evidence-weak-persistence-rates",
+      "headline": {
+        "en": "The GLP-1 Paradox: Strong Clinical Evidence, Weak Persistence Rates",
+        "es": "The GLP-1 Paradox: Strong Clinical Evidence, Weak Persistence Rates",
+        "zh": "The GLP-1 Paradox: Strong Clinical Evidence, Weak Persistence Rates",
+        "vi": "The GLP-1 Paradox: Strong Clinical Evidence, Weak Persistence Rates",
+        "ja": "The GLP-1 Paradox: Strong Clinical Evidence, Weak Persistence Rates"
+      },
+      "summary": {
+        "en": "The GLP-1 Paradox: Strong Clinical Evidence, Weak Persistence Rates Explore the factors impacting GLP-1 patient adherence and persistence, including access and affordability barriers. This infographic highlights key intervention opportunities for pharma teams to help patients stay on therapy. mcotta",
+        "es": "The GLP-1 Paradox: Strong Clinical Evidence, Weak Persistence Rates Explore the factors impacting GLP-1 patient adherence and persistence, including access and affordability barriers. This infographic highlights key intervention opportunities for pharma teams to help patients stay on therapy. mcotta",
+        "zh": "The GLP-1 Paradox: Strong Clinical Evidence, Weak Persistence Rates Explore the factors impacting GLP-1 patient adherence and persistence, including access and affordability barriers. This infographic highlights key intervention opportunities for pharma teams to help patients stay on therapy. mcotta",
+        "vi": "The GLP-1 Paradox: Strong Clinical Evidence, Weak Persistence Rates Explore the factors impacting GLP-1 patient adherence and persistence, including access and affordability barriers. This infographic highlights key intervention opportunities for pharma teams to help patients stay on therapy. mcotta",
+        "ja": "The GLP-1 Paradox: Strong Clinical Evidence, Weak Persistence Rates Explore the factors impacting GLP-1 patient adherence and persistence, including access and affordability barriers. This infographic highlights key intervention opportunities for pharma teams to help patients stay on therapy. mcotta"
+      },
+      "category": "Pharma",
+      "score": -20,
+      "patientImpact": {
+        "en": "May affect drug access, coverage, or cost.",
+        "es": "May affect drug access, coverage, or cost.",
+        "zh": "May affect drug access, coverage, or cost.",
+        "vi": "May affect drug access, coverage, or cost.",
+        "ja": "May affect drug access, coverage, or cost."
+      },
+      "link": "https://www.fiercepharma.com/resource/glp-1-paradox-strong-clinical-evidence-weak-persistence-rates",
+      "published": "Tue, 17 Nov 2026 14:40:10 +0000"
+    },
+    {
+      "id": "https://www.fiercepharma.com/resource/foundation-becomes-work-what-it-takes-own-biomedical-reference-layer",
+      "headline": {
+        "en": "The foundation becomes the work: what it takes to own a biomedical reference layer",
+        "es": "The foundation becomes the work: what it takes to own a biomedical reference layer",
+        "zh": "The foundation becomes the work: what it takes to own a biomedical reference layer",
+        "vi": "The foundation becomes the work: what it takes to own a biomedical reference layer",
+        "ja": "The foundation becomes the work: what it takes to own a biomedical reference layer"
+      },
+      "summary": {
+        "en": "The foundation becomes the work: what it takes to own a biomedical reference layer Building and maintaining a biomedical reference layer can create challenges for biopharma teams. Download this free white paper to explore how connecting proprietary information with real-time public data can reduce b",
+        "es": "The foundation becomes the work: what it takes to own a biomedical reference layer Building and maintaining a biomedical reference layer can create challenges for biopharma teams. Download this free white paper to explore how connecting proprietary information with real-time public data can reduce b",
+        "zh": "The foundation becomes the work: what it takes to own a biomedical reference layer Building and maintaining a biomedical reference layer can create challenges for biopharma teams. Download this free white paper to explore how connecting proprietary information with real-time public data can reduce b",
+        "vi": "The foundation becomes the work: what it takes to own a biomedical reference layer Building and maintaining a biomedical reference layer can create challenges for biopharma teams. Download this free white paper to explore how connecting proprietary information with real-time public data can reduce b",
+        "ja": "The foundation becomes the work: what it takes to own a biomedical reference layer Building and maintaining a biomedical reference layer can create challenges for biopharma teams. Download this free white paper to explore how connecting proprietary information with real-time public data can reduce b"
+      },
+      "category": "Pharma",
+      "score": -50,
+      "patientImpact": {
+        "en": "May affect drug access, coverage, or cost.",
+        "es": "May affect drug access, coverage, or cost.",
+        "zh": "May affect drug access, coverage, or cost.",
+        "vi": "May affect drug access, coverage, or cost.",
+        "ja": "May affect drug access, coverage, or cost."
+      },
+      "link": "https://www.fiercepharma.com/resource/foundation-becomes-work-what-it-takes-own-biomedical-reference-layer",
+      "published": "Tue, 08 Dec 2026 20:12:50 +0000"
+    },
+    {
+      "id": "https://www.fiercepharma.com/resource/hidden-risk-biologics-and-advanced-therapeutic-development-managing-analytical",
+      "headline": {
+        "en": "The hidden risk in biologics and advanced therapeutic development: Managing analytical fragmentation",
+        "es": "The hidden risk in biologics and advanced therapeutic development: Managing analytical fragmentation",
+        "zh": "The hidden risk in biologics and advanced therapeutic development: Managing analytical fragmentation",
+        "vi": "The hidden risk in biologics and advanced therapeutic development: Managing analytical fragmentation",
+        "ja": "The hidden risk in biologics and advanced therapeutic development: Managing analytical fragmentation"
+      },
+      "summary": {
+        "en": "The hidden risk in biologics and advanced therapeutic development: Managing analytical fragmentation As biologics and advanced therapies grow more complex, analytical fragmentation can create risks around consistency and knowledge transfer. Download this free white paper to learn how centralized ana",
+        "es": "The hidden risk in biologics and advanced therapeutic development: Managing analytical fragmentation As biologics and advanced therapies grow more complex, analytical fragmentation can create risks around consistency and knowledge transfer. Download this free white paper to learn how centralized ana",
+        "zh": "The hidden risk in biologics and advanced therapeutic development: Managing analytical fragmentation As biologics and advanced therapies grow more complex, analytical fragmentation can create risks around consistency and knowledge transfer. Download this free white paper to learn how centralized ana",
+        "vi": "The hidden risk in biologics and advanced therapeutic development: Managing analytical fragmentation As biologics and advanced therapies grow more complex, analytical fragmentation can create risks around consistency and knowledge transfer. Download this free white paper to learn how centralized ana",
+        "ja": "The hidden risk in biologics and advanced therapeutic development: Managing analytical fragmentation As biologics and advanced therapies grow more complex, analytical fragmentation can create risks around consistency and knowledge transfer. Download this free white paper to learn how centralized ana"
+      },
+      "category": "Pharma",
+      "score": -50,
+      "patientImpact": {
+        "en": "May affect drug access, coverage, or cost.",
+        "es": "May affect drug access, coverage, or cost.",
+        "zh": "May affect drug access, coverage, or cost.",
+        "vi": "May affect drug access, coverage, or cost.",
+        "ja": "May affect drug access, coverage, or cost."
+      },
+      "link": "https://www.fiercepharma.com/resource/hidden-risk-biologics-and-advanced-therapeutic-development-managing-analytical",
+      "published": "Wed, 02 Dec 2026 18:36:40 +0000"
+    }
+  ]
 }
