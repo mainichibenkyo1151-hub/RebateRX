@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T04:00:03.103200Z",
-  "count": 3,
+  "generatedAt": "2026-12-19T11:32:41.119523Z",
+  "count": 4,
   "articles": [
     {
       "id": "https://www.fiercepharma.com/premium/webinar/1385945",
@@ -85,6 +85,34 @@
       },
       "link": "https://www.fiercepharma.com/resource/foundation-becomes-work-what-it-takes-own-biomedical-reference-layer",
       "published": "Tue, 08 Dec 2026 20:12:50 +0000"
+    },
+    {
+      "id": "https://www.fiercepharma.com/resource/hidden-risk-biologics-and-advanced-therapeutic-development-managing-analytical",
+      "headline": {
+        "en": "The hidden risk in biologics and advanced therapeutic development: Managing analytical fragmentation",
+        "es": "The hidden risk in biologics and advanced therapeutic development: Managing analytical fragmentation",
+        "zh": "The hidden risk in biologics and advanced therapeutic development: Managing analytical fragmentation",
+        "vi": "The hidden risk in biologics and advanced therapeutic development: Managing analytical fragmentation",
+        "ja": "The hidden risk in biologics and advanced therapeutic development: Managing analytical fragmentation"
+      },
+      "summary": {
+        "en": "The hidden risk in biologics and advanced therapeutic development: Managing analytical fragmentation As biologics and advanced therapies grow more complex, analytical fragmentation can create risks around consistency and knowledge transfer. Download this free white paper to learn how centralized ana",
+        "es": "The hidden risk in biologics and advanced therapeutic development: Managing analytical fragmentation As biologics and advanced therapies grow more complex, analytical fragmentation can create risks around consistency and knowledge transfer. Download this free white paper to learn how centralized ana",
+        "zh": "The hidden risk in biologics and advanced therapeutic development: Managing analytical fragmentation As biologics and advanced therapies grow more complex, analytical fragmentation can create risks around consistency and knowledge transfer. Download this free white paper to learn how centralized ana",
+        "vi": "The hidden risk in biologics and advanced therapeutic development: Managing analytical fragmentation As biologics and advanced therapies grow more complex, analytical fragmentation can create risks around consistency and knowledge transfer. Download this free white paper to learn how centralized ana",
+        "ja": "The hidden risk in biologics and advanced therapeutic development: Managing analytical fragmentation As biologics and advanced therapies grow more complex, analytical fragmentation can create risks around consistency and knowledge transfer. Download this free white paper to learn how centralized ana"
+      },
+      "category": "Pharma",
+      "score": -50,
+      "patientImpact": {
+        "en": "May affect drug access, coverage, or cost.",
+        "es": "May affect drug access, coverage, or cost.",
+        "zh": "May affect drug access, coverage, or cost.",
+        "vi": "May affect drug access, coverage, or cost.",
+        "ja": "May affect drug access, coverage, or cost."
+      },
+      "link": "https://www.fiercepharma.com/resource/hidden-risk-biologics-and-advanced-therapeutic-development-managing-analytical",
+      "published": "Wed, 02 Dec 2026 18:36:40 +0000"
     }
   ]
 }
