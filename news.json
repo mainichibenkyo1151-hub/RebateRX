@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T04:56:45.693522Z",
+  "generatedAt": "2026-12-23T13:12:19.636572Z",
   "count": 25,
   "articles": [
     {
@@ -367,6 +367,34 @@
       "published": "Thu, 05 Nov 2026 12:30:00 GMT"
     },
     {
+      "id": "https://www.fiercepharma.com/premium/webinar/1385945",
+      "headline": {
+        "en": "Modern Hematology Care: What Real-World Evidence Reveals",
+        "es": "Modern Hematology Care: What Real-World Evidence Reveals",
+        "zh": "Modern Hematology Care: What Real-World Evidence Reveals",
+        "vi": "Modern Hematology Care: What Real-World Evidence Reveals",
+        "ja": "Modern Hematology Care: What Real-World Evidence Reveals"
+      },
+      "summary": {
+        "en": "Modern Hematology Care: What Real-World Evidence Reveals dwunderlin Tue, 12/08/2026 - 12:49 Thu, 02/04/2027 - 11:00 Resource Type Webinar Amy Pierre, MSN, RN, ANP-BC Clinical advances in hematology are opening new opportunities for patients, and new questions for the researchers and clinicians who c",
+        "es": "Modern Hematology Care: What Real-World Evidence Reveals dwunderlin Tue, 12/08/2026 - 12:49 Thu, 02/04/2027 - 11:00 Resource Type Webinar Amy Pierre, MSN, RN, ANP-BC Clinical advances in hematology are opening new opportunities for patients, and new questions for the researchers and clinicians who c",
+        "zh": "Modern Hematology Care: What Real-World Evidence Reveals dwunderlin Tue, 12/08/2026 - 12:49 Thu, 02/04/2027 - 11:00 Resource Type Webinar Amy Pierre, MSN, RN, ANP-BC Clinical advances in hematology are opening new opportunities for patients, and new questions for the researchers and clinicians who c",
+        "vi": "Modern Hematology Care: What Real-World Evidence Reveals dwunderlin Tue, 12/08/2026 - 12:49 Thu, 02/04/2027 - 11:00 Resource Type Webinar Amy Pierre, MSN, RN, ANP-BC Clinical advances in hematology are opening new opportunities for patients, and new questions for the researchers and clinicians who c",
+        "ja": "Modern Hematology Care: What Real-World Evidence Reveals dwunderlin Tue, 12/08/2026 - 12:49 Thu, 02/04/2027 - 11:00 Resource Type Webinar Amy Pierre, MSN, RN, ANP-BC Clinical advances in hematology are opening new opportunities for patients, and new questions for the researchers and clinicians who c"
+      },
+      "category": "Pharma",
+      "score": 50,
+      "patientImpact": {
+        "en": "May affect drug access, coverage, or cost.",
+        "es": "May affect drug access, coverage, or cost.",
+        "zh": "May affect drug access, coverage, or cost.",
+        "vi": "May affect drug access, coverage, or cost.",
+        "ja": "May affect drug access, coverage, or cost."
+      },
+      "link": "https://www.fiercepharma.com/premium/webinar/1385945",
+      "published": "Tue, 08 Dec 2026 17:49:50 +0000"
+    },
+    {
       "id": "https://www.drugchannels.net/2026/11/the-state-of-employer-pharmacy-benefits.html",
       "headline": {
         "en": "The State of Employer Pharmacy Benefits in 2026: When Plan Savings Come From Higher Patient Costs",
@@ -535,6 +563,34 @@
       "published": "Fri, 20 Nov 2026 11:00:00 GMT"
     },
     {
+      "id": "https://www.fiercepharma.com/premium/webinar/1385880",
+      "headline": {
+        "en": "Beyond Batch: Continuous Biomanufacturing at Commercial Scale",
+        "es": "Beyond Batch: Continuous Biomanufacturing at Commercial Scale",
+        "zh": "Beyond Batch: Continuous Biomanufacturing at Commercial Scale",
+        "vi": "Beyond Batch: Continuous Biomanufacturing at Commercial Scale",
+        "ja": "Beyond Batch: Continuous Biomanufacturing at Commercial Scale"
+      },
+      "summary": {
+        "en": "Beyond Batch: Continuous Biomanufacturing at Commercial Scale scox Fri, 12/04/2026 - 12:49 Tue, 12/15/2026 - 11:00 Resource Type Webinar Jon Gunther Aggregation in bispecific antibodies and protein clipping in Fc-fusion proteins can complicate fed-batch manufacturing. In this presentation, we'll dra",
+        "es": "Beyond Batch: Continuous Biomanufacturing at Commercial Scale scox Fri, 12/04/2026 - 12:49 Tue, 12/15/2026 - 11:00 Resource Type Webinar Jon Gunther Aggregation in bispecific antibodies and protein clipping in Fc-fusion proteins can complicate fed-batch manufacturing. In this presentation, we'll dra",
+        "zh": "Beyond Batch: Continuous Biomanufacturing at Commercial Scale scox Fri, 12/04/2026 - 12:49 Tue, 12/15/2026 - 11:00 Resource Type Webinar Jon Gunther Aggregation in bispecific antibodies and protein clipping in Fc-fusion proteins can complicate fed-batch manufacturing. In this presentation, we'll dra",
+        "vi": "Beyond Batch: Continuous Biomanufacturing at Commercial Scale scox Fri, 12/04/2026 - 12:49 Tue, 12/15/2026 - 11:00 Resource Type Webinar Jon Gunther Aggregation in bispecific antibodies and protein clipping in Fc-fusion proteins can complicate fed-batch manufacturing. In this presentation, we'll dra",
+        "ja": "Beyond Batch: Continuous Biomanufacturing at Commercial Scale scox Fri, 12/04/2026 - 12:49 Tue, 12/15/2026 - 11:00 Resource Type Webinar Jon Gunther Aggregation in bispecific antibodies and protein clipping in Fc-fusion proteins can complicate fed-batch manufacturing. In this presentation, we'll dra"
+      },
+      "category": "Pharma",
+      "score": 0,
+      "patientImpact": {
+        "en": "May affect drug access, coverage, or cost.",
+        "es": "May affect drug access, coverage, or cost.",
+        "zh": "May affect drug access, coverage, or cost.",
+        "vi": "May affect drug access, coverage, or cost.",
+        "ja": "May affect drug access, coverage, or cost."
+      },
+      "link": "https://www.fiercepharma.com/premium/webinar/1385880",
+      "published": "Fri, 04 Dec 2026 17:49:59 +0000"
+    },
+    {
       "id": "https://www.drugchannels.net/2026/12/a-farewell-from-adam.html",
       "headline": {
         "en": "A Farewell from Adam",
@@ -645,62 +701,6 @@
       },
       "link": "https://www.drugchannels.net/2026/11/biopharmas-ai-fork-in-road.html",
       "published": "Mon, 02 Nov 2026 11:00:00 GMT"
-    },
-    {
-      "id": "https://www.drugchannels.net/2026/12/from-wac-to-net-why-distribution.html",
-      "headline": {
-        "en": "From WAC to Net: Why Distribution Strategy Deserves a Seat at the Gross-to-Net Table",
-        "es": "From WAC to Net: Why Distribution Strategy Deserves a Seat at the Gross-to-Net Table",
-        "zh": "From WAC to Net: Why Distribution Strategy Deserves a Seat at the Gross-to-Net Table",
-        "vi": "From WAC to Net: Why Distribution Strategy Deserves a Seat at the Gross-to-Net Table",
-        "ja": "From WAC to Net: Why Distribution Strategy Deserves a Seat at the Gross-to-Net Table"
-      },
-      "summary": {
-        "en": "Today's guest post comes from Adam Keeth, SVP, Trade Relations at Direct Customer Solutions (DCS). Adam examines how pharmaceutical distribution strategy can influence gross-to-net performance, data visibility, and cash flow. He highlights the value of considering total channel economics and launch ",
-        "es": "Today's guest post comes from Adam Keeth, SVP, Trade Relations at Direct Customer Solutions (DCS). Adam examines how pharmaceutical distribution strategy can influence gross-to-net performance, data visibility, and cash flow. He highlights the value of considering total channel economics and launch ",
-        "zh": "Today's guest post comes from Adam Keeth, SVP, Trade Relations at Direct Customer Solutions (DCS). Adam examines how pharmaceutical distribution strategy can influence gross-to-net performance, data visibility, and cash flow. He highlights the value of considering total channel economics and launch ",
-        "vi": "Today's guest post comes from Adam Keeth, SVP, Trade Relations at Direct Customer Solutions (DCS). Adam examines how pharmaceutical distribution strategy can influence gross-to-net performance, data visibility, and cash flow. He highlights the value of considering total channel economics and launch ",
-        "ja": "Today's guest post comes from Adam Keeth, SVP, Trade Relations at Direct Customer Solutions (DCS). Adam examines how pharmaceutical distribution strategy can influence gross-to-net performance, data visibility, and cash flow. He highlights the value of considering total channel economics and launch "
-      },
-      "category": "Pharma",
-      "score": -40,
-      "patientImpact": {
-        "en": "May affect drug access, coverage, or cost.",
-        "es": "May affect drug access, coverage, or cost.",
-        "zh": "May affect drug access, coverage, or cost.",
-        "vi": "May affect drug access, coverage, or cost.",
-        "ja": "May affect drug access, coverage, or cost."
-      },
-      "link": "https://www.drugchannels.net/2026/12/from-wac-to-net-why-distribution.html",
-      "published": "Fri, 04 Dec 2026 11:00:00 GMT"
-    },
-    {
-      "id": "https://www.drugchannels.net/2026/10/informas-trade-and-channel-strategies.html",
-      "headline": {
-        "en": "Informa's Trade and Channel Strategies",
-        "es": "Informa's Trade and Channel Strategies",
-        "zh": "Informa's Trade and Channel Strategies",
-        "vi": "Informa's Trade and Channel Strategies",
-        "ja": "Informa's Trade and Channel Strategies"
-      },
-      "summary": {
-        "en": "December 8-10, 2026, W Philadelphia Exclusive Offer—Use promo 26DC10 to save 10%* NAVIGATE THE CONVERGENCE: PREPARE, DON'T PREDICT In the next eighteen months, every assumption of pharmaceutical channel strategy breaks all at once. The patent cliff, WAC reductions, loss of exclusivity, medical benef",
-        "es": "December 8-10, 2026, W Philadelphia Exclusive Offer—Use promo 26DC10 to save 10%* NAVIGATE THE CONVERGENCE: PREPARE, DON'T PREDICT In the next eighteen months, every assumption of pharmaceutical channel strategy breaks all at once. The patent cliff, WAC reductions, loss of exclusivity, medical benef",
-        "zh": "December 8-10, 2026, W Philadelphia Exclusive Offer—Use promo 26DC10 to save 10%* NAVIGATE THE CONVERGENCE: PREPARE, DON'T PREDICT In the next eighteen months, every assumption of pharmaceutical channel strategy breaks all at once. The patent cliff, WAC reductions, loss of exclusivity, medical benef",
-        "vi": "December 8-10, 2026, W Philadelphia Exclusive Offer—Use promo 26DC10 to save 10%* NAVIGATE THE CONVERGENCE: PREPARE, DON'T PREDICT In the next eighteen months, every assumption of pharmaceutical channel strategy breaks all at once. The patent cliff, WAC reductions, loss of exclusivity, medical benef",
-        "ja": "December 8-10, 2026, W Philadelphia Exclusive Offer—Use promo 26DC10 to save 10%* NAVIGATE THE CONVERGENCE: PREPARE, DON'T PREDICT In the next eighteen months, every assumption of pharmaceutical channel strategy breaks all at once. The patent cliff, WAC reductions, loss of exclusivity, medical benef"
-      },
-      "category": "Pharma",
-      "score": -40,
-      "patientImpact": {
-        "en": "May affect drug access, coverage, or cost.",
-        "es": "May affect drug access, coverage, or cost.",
-        "zh": "May affect drug access, coverage, or cost.",
-        "vi": "May affect drug access, coverage, or cost.",
-        "ja": "May affect drug access, coverage, or cost."
-      },
-      "link": "https://www.drugchannels.net/2026/10/informas-trade-and-channel-strategies.html",
-      "published": "Mon, 19 Oct 2026 10:30:00 GMT"
     }
   ]
 }
